@@ -1,0 +1,35 @@
+    611156  1096 log on: C:\mali\log\vdectest.exe-10392.txt, integrity 0x3000, app container 0, restricted 0
+    611156  1096 . D3DKMTOpenAdapterFromGdiDisplayName
+    611156  1096 . D3DKMTQueryAdapterInfo
+    611156  1096 D3DKMTQueryAdapterInfo: type 3, 24 bytes
+    611156  1096 . D3DKMTQueryAdapterInfo
+    611156  1096 D3DKMTQueryAdapterInfo: type 1, 524 bytes
+    611156  1096 . D3DKMTQueryAdapterInfo
+    611156  1096 D3DKMTQueryAdapterInfo: type 11, 4 bytes
+    611156  1096 . OpenAdapter10_2
+    611156  1096 . D3DKMTQueryAdapterInfo
+    611156  1096 D3DKMTQueryAdapterInfo: type 0, 64 bytes
+    611156  1096 D3DKMTQueryAdapterInfo: unsupported query type (Type=0, PrivateDriverDataSize=64)
+    611156  1096 OpenAdapter: UmdVideo 0, here 0
+    611156  1096 OpenAdapter: UmdReportFL11 0, here 0
+    611156  1096 OpenAdapter: KMD adapter info 0x80004005, magic 0x00000000, UmdDdi 0, UmdMsaa 0 (here 0), UmdRedirect 0: offering D3D10.0
+    611156  1096 . GetCaps
+    611156  1096 GetCaps: type 130, 4 bytes
+    611156  1096 . GetSupportedVersions
+    611156  1096 . GetSupportedVersions
+    611156  1096 . D3DKMTQueryAdapterInfo
+    611156  1096 D3DKMTQueryAdapterInfo: type 1, 524 bytes
+    611156  1096 . D3DKMTQueryAdapterInfo
+    611156  1096 D3DKMTQueryAdapterInfo: type 11, 4 bytes
+    611156  1096 . OpenAdapter10_2
+    611156  1096 . D3DKMTQueryAdapterInfo
+    611156  1096 D3DKMTQueryAdapterInfo: type 0, 64 bytes
+    611156  1096 D3DKMTQueryAdapterInfo: unsupported query type (Type=0, PrivateDriverDataSize=64)
+    611156  1096 OpenAdapter: UmdVideo 0, here 0
+    611156  1096 OpenAdapter: UmdReportFL11 0, here 0
+    611156  1096 OpenAdapter: KMD adapter info 0x80004005, magic 0x00000000, UmdDdi 0, UmdMsaa 0 (here 0), UmdRedirect 0: offering D3D10.0
+    611156  1096 . GetSupportedVersions
+    611156  1096 . GetSupportedVersions
+    611156  1096 . CloseAdapter
+    611156  1096 . CloseAdapter
+    611156  1096 . D3DKMTCloseAdapter

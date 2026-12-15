@@ -1,0 +1,4 @@
+D3D11CreateDevice with VIDEO_SUPPORT: 0x00000000, feature level 10_1
+ID3D11VideoDevice: yes (0x00000000)
+NV12 format support: 0x00000000 0x3882c320 decoder-output texture2d
+decoder profiles: 0

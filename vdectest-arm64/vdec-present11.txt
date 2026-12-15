@@ -1,0 +1,3 @@
+swap chain created (software), feature level 0xa000
+presented 3 frames
+PASS

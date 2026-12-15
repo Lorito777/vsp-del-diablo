@@ -1,0 +1,20 @@
+D3D11CreateDevice with VIDEO_SUPPORT: 0x00000000, feature level 10_1
+ID3D11VideoDevice: yes (0x00000000)
+NV12 format support: 0x00000000 0x3882c320 decoder-output texture2d
+decoder profiles: 0
+video processor:
+  NV12 format support 0x3882c320 vp-input sample
+  B8G8R8A8 format support 0x311ef3f3 vp-output
+  enumerator: NV12 0x1, B8G8R8A8 0x3, device caps 0x1c, feature caps 0x81, 1 input stream(s)
+  NV12 -> BGRA, same size                      MATCH (0 of 12288 pixels off, largest difference 1)
+  NV12 -> BGRA, 2x                             MATCH (0 of 49152 pixels off, largest difference 0)
+  NV12 -> BGRA, source rect, 0.73x             MATCH (0 of 4466 pixels off, largest difference 0)
+  dest rect, target rect, background           MATCH (0 of 49152 pixels off, largest difference 1)
+  CreateVideoProcessorInputView: 0x80070057
+  BGRA input with BIND_SHADER_RESOURCE only: 0x80070057; again with RENDER_TARGET too
+  BGRA -> BGRA, 0.6x                           MATCH (0 of 4466 pixels off, largest difference 1)
+NV12 as two shader resource views:
+  CreateShaderResourceView R8_UNORM (luma): 0x00000000
+  CreateShaderResourceView R8G8_UNORM (chroma): 0x00000000
+  luma, Cb, Cr through the plane views         MATCH (0 of 12288 pixels off, largest difference 0)
+video processor tests: PASS (0 failed)

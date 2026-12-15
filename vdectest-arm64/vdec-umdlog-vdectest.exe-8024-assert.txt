@@ -1,0 +1,4 @@
+    613625  8276 ASSERT ../mesa/src/gallium/drivers/softpipe/sp_texture.c:294: spr->dt
+    613625  8276 ASSERT ../mesa/src/gallium/drivers/softpipe/sp_texture.c:294: spr->dt
+    613640  8276 ASSERT ../mesa/src/gallium/drivers/softpipe/sp_texture.c:294: spr->dt
+    613640  8276 ASSERT ../mesa/src/gallium/drivers/softpipe/sp_texture.c:294: spr->dt

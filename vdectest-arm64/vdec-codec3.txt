@@ -1,0 +1,15 @@
+D3D11CreateDevice with VIDEO_SUPPORT: 0x00000000, feature level 10_1
+ID3D11VideoDevice: yes (0x00000000)
+NV12 format support: 0x00000000 0x3882c320 decoder-output texture2d
+decoder profiles: 4
+  {1b81be68-a0c7-11d3-...} H.264 VLD no FGT NV12 yes
+  {5b11d51b-2f4c-4452-...} HEVC Main NV12 yes
+  {463707f8-a1d0-4585-...} VP9 profile 0 NV12 yes
+  {b8be4ccb-cf53-46ba-...} AV1 Main NV12 yes
+AV1 Main decoder configs for 352x288: 1 (0x00000000)
+  config 0: ConfigBitstreamRaw 1
+NV12 decoder texture array 352x288 x 10: 0x00000000
+CreateVideoDecoder AV1 Main: 0x00000000
+AV1 Main: pictures 13, frames out 12, decode errors 0
+output md5 5b9bb624393f406f8edd9652c979b6ed
+fake pattern: MATCH

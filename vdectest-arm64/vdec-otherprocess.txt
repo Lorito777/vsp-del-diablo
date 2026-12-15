@@ -1,0 +1,1 @@
+D3D11CreateDevice with VIDEO_SUPPORT: 0x887a0004, feature level 0_0

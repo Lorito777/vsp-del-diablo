@@ -1,0 +1,19 @@
+D3D11CreateDevice with VIDEO_SUPPORT: 0x00000000, feature level 10_1
+ID3D11VideoDevice: yes (0x00000000)
+NV12 format support: 0x00000000 0x3882c320 decoder-output texture2d
+decoder profiles: 4
+  {1b81be68-a0c7-11d3-...} H.264 VLD no FGT NV12 yes
+  {5b11d51b-2f4c-4452-...} HEVC Main NV12 yes
+  {463707f8-a1d0-4585-...} VP9 profile 0 NV12 yes
+  {b8be4ccb-cf53-46ba-...} AV1 Main NV12 yes
+decoder configs for 176x144: 1 (0x00000000)
+  config 0: ConfigBitstreamRaw 2
+NV12 decoder texture array 176x144 x 20, BindFlags 0x208, MiscFlags 0x0: 0x00000000
+NV12 staging texture: 0x00000000
+CreateVideoDecoder: 0x00000000
+decoded picture (slice 0) through the video processor: MATCH (0 of 25344 pixels off)
+pictures 12, frames out 12, decode errors 0
+time: 54.7 ms total, 0.10 ms per picture in Begin..EndFrame, 0.04 ms per frame copied out
+vdpu383.sys runs: not readable from this process
+output md5 75a76917d9bd05a300e763e06a323650
+fake pattern: MATCH

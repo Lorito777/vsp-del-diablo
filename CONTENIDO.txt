@@ -1,0 +1,126 @@
+./.git/HEAD
+./.git/config
+./.git/description
+./.git/hooks/applypatch-msg.sample
+./.git/hooks/commit-msg.sample
+./.git/hooks/fsmonitor-watchman.sample
+./.git/hooks/post-update.sample
+./.git/hooks/pre-applypatch.sample
+./.git/hooks/pre-commit.sample
+./.git/hooks/pre-merge-commit.sample
+./.git/hooks/pre-push.sample
+./.git/hooks/pre-rebase.sample
+./.git/hooks/pre-receive.sample
+./.git/hooks/prepare-commit-msg.sample
+./.git/hooks/push-to-checkout.sample
+./.git/hooks/sendemail-validate.sample
+./.git/hooks/update.sample
+./.git/info/exclude
+./CONTENIDO.txt
+./mesa-d3d10umd-panfrost-arm64/copytest.exe
+./mesa-d3d10umd-panfrost-arm64/d3dprobe.exe
+./mesa-d3d10umd-panfrost-arm64/gsso.exe
+./mesa-d3d10umd-panfrost-arm64/libgallium_d3d10.dll
+./mesa-d3d10umd-panfrost-arm64/lowtri.exe
+./mesa-d3d10umd-panfrost-arm64/msedge.exe
+./mesa-d3d10umd-panfrost-arm64/plainprobe.exe
+./mesa-d3d10umd-panfrost-arm64/present.exe
+./mesa-d3d10umd-panfrost-arm64/triangle.exe
+./mesa-d3d10umd-panfrost-arm64/warpref.exe
+./mesa-d3d10umd-panfrost-x64/emucheck.exe
+./mesa-d3d10umd-panfrost-x64/libgallium_d3d10.dll
+./mesa-d3d10umd-panfrost-x64/triangle.exe
+./mesa-d3d10umd-panfrost-x86/emucheck.exe
+./mesa-d3d10umd-panfrost-x86/libgallium_d3d10.dll
+./mesa-d3d10umd-panfrost-x86/triangle.exe
+./vdectest-arm64/tests/data/testsrc-176x144-high.264
+./vdectest-arm64/tests/data/testsrc-176x144-main.hevc
+./vdectest-arm64/tests/data/testsrc-176x144-p0.ivf
+./vdectest-arm64/tests/data/testsrc-352x288-2tiles.av1.ivf
+./vdectest-arm64/vdec-chromium.err
+./vdectest-arm64/vdec-chromium.txt
+./vdectest-arm64/vdec-chrtex.err
+./vdectest-arm64/vdec-chrtex.txt
+./vdectest-arm64/vdec-codec1.err
+./vdectest-arm64/vdec-codec1.txt
+./vdectest-arm64/vdec-codec2.err
+./vdectest-arm64/vdec-codec2.txt
+./vdectest-arm64/vdec-codec3.err
+./vdectest-arm64/vdec-codec3.txt
+./vdectest-arm64/vdec-codec4.err
+./vdectest-arm64/vdec-codec4.txt
+./vdectest-arm64/vdec-decode.err
+./vdectest-arm64/vdec-decode.txt
+./vdectest-arm64/vdec-nodevice.err
+./vdectest-arm64/vdec-nodevice.txt
+./vdectest-arm64/vdec-noprofiles.err
+./vdectest-arm64/vdec-noprofiles.txt
+./vdectest-arm64/vdec-off.err
+./vdectest-arm64/vdec-off.txt
+./vdectest-arm64/vdec-otherprocess.err
+./vdectest-arm64/vdec-otherprocess.txt
+./vdectest-arm64/vdec-present11.err
+./vdectest-arm64/vdec-present11.txt
+./vdectest-arm64/vdec-reglog-codec1.txt
+./vdectest-arm64/vdec-reglog-codec2.txt
+./vdectest-arm64/vdec-reglog-codec3.txt
+./vdectest-arm64/vdec-reglog-codec4.txt
+./vdectest-arm64/vdec-srv.err
+./vdectest-arm64/vdec-srv.txt
+./vdectest-arm64/vdec-srvcopy.err
+./vdectest-arm64/vdec-srvcopy.txt
+./vdectest-arm64/vdec-srvcopylate.err
+./vdectest-arm64/vdec-srvcopylate.txt
+./vdectest-arm64/vdec-srvlate.err
+./vdectest-arm64/vdec-srvlate.txt
+./vdectest-arm64/vdec-srvzc0.err
+./vdectest-arm64/vdec-srvzc0.txt
+./vdectest-arm64/vdec-triangle11.err
+./vdectest-arm64/vdec-triangle11.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-10392.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-10420-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-10420.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-10796-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-10796.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-1444-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-1444.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-2064-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-2064.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-2540.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-4108-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-4108.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-5000-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-5000.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-5144.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-5516-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-5516.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-6312.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-6448-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-6448.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-7508-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-7508.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-8024-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-8024.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-8464-assert.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-8464.txt
+./vdectest-arm64/vdec-umdlog-vdectest.exe-9592.txt
+./vdectest-arm64/vdec-vp.err
+./vdectest-arm64/vdec-vp.txt
+./vdectest-arm64/vt/vdectest.exe
+b7ade95571561caf28c86940b2bc604709f19a9d21d026e262142e880082a326  ./mesa-d3d10umd-panfrost-arm64/d3dprobe.exe
+b39384af8fa730b6965ee55217c0238cc06517a5ab0f97209e056e47525ea667  ./mesa-d3d10umd-panfrost-arm64/lowtri.exe
+b7ade95571561caf28c86940b2bc604709f19a9d21d026e262142e880082a326  ./mesa-d3d10umd-panfrost-arm64/plainprobe.exe
+b39384af8fa730b6965ee55217c0238cc06517a5ab0f97209e056e47525ea667  ./mesa-d3d10umd-panfrost-arm64/triangle.exe
+e03cd6037a55fd23e1e93584fe403e6121a1330595131d48e09e184d7e03116c  ./mesa-d3d10umd-panfrost-arm64/present.exe
+5cb6b09858295286d273548fabbe3541662616ccb3506a67a0035d49db705efb  ./mesa-d3d10umd-panfrost-arm64/gsso.exe
+2e05e3322b273c717da5cb398eeb1e7104cc3812f41c4355a2fc712c697efe9b  ./mesa-d3d10umd-panfrost-arm64/copytest.exe
+b7ade95571561caf28c86940b2bc604709f19a9d21d026e262142e880082a326  ./mesa-d3d10umd-panfrost-arm64/warpref.exe
+b7ade95571561caf28c86940b2bc604709f19a9d21d026e262142e880082a326  ./mesa-d3d10umd-panfrost-arm64/msedge.exe
+4cc4f496b548a3230769b4a75757f5a4999513cac0555e8d8ef6f26fbe6b37c1  ./mesa-d3d10umd-panfrost-arm64/libgallium_d3d10.dll
+dd5ade0dfa56f5958b41f6708dd7a76843e8ed717c0ceabc8f062b71a763b775  ./mesa-d3d10umd-panfrost-x86/triangle.exe
+abce541534ac4564b9d856d89eab1884ef92ef0e2b1f011c4d6de096ddfcfec8  ./mesa-d3d10umd-panfrost-x86/libgallium_d3d10.dll
+e99dd776e4cc627a263b7dd2e5a96885ecf821b108158f185ccec9157567dcc2  ./mesa-d3d10umd-panfrost-x86/emucheck.exe
+450f30dd779ce0660e0459b49ce9efe29d99c5905661b3bc2bbdec3ef714e2bb  ./vdectest-arm64/vt/vdectest.exe
+3909db00a74ad368f7dc64c67c0bdd3f86f4ac2955d5ac4ba6d9933de47b4349  ./mesa-d3d10umd-panfrost-x64/triangle.exe
+8e630d5c3dcb08eda9590fc6ecb4df231dc2b2bd82e734696d8b2dfb4392d995  ./mesa-d3d10umd-panfrost-x64/libgallium_d3d10.dll
+4f4729449f08f825e415efe8cac11d94475db3c6ea00603e7350316c32e9f3c0  ./mesa-d3d10umd-panfrost-x64/emucheck.exe

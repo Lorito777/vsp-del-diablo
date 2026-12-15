@@ -1,0 +1,1 @@
+    611984 10276 ASSERT ../mesa/src/gallium/drivers/softpipe/sp_texture.c:294: spr->dt

@@ -1,0 +1,1303 @@
+    613171  1556 log on: C:\mali\log\vdectest.exe-6448.txt, integrity 0x3000, app container 0, restricted 0
+    613171  1556 . D3DKMTOpenAdapterFromGdiDisplayName
+    613171  1556 . D3DKMTQueryAdapterInfo
+    613171  1556 D3DKMTQueryAdapterInfo: type 3, 24 bytes
+    613171  1556 . D3DKMTQueryAdapterInfo
+    613171  1556 D3DKMTQueryAdapterInfo: type 1, 524 bytes
+    613171  1556 . D3DKMTQueryAdapterInfo
+    613171  1556 D3DKMTQueryAdapterInfo: type 11, 4 bytes
+    613171  1556 . OpenAdapter10_2
+    613171  1556 . D3DKMTQueryAdapterInfo
+    613171  1556 D3DKMTQueryAdapterInfo: type 0, 64 bytes
+    613171  1556 D3DKMTQueryAdapterInfo: unsupported query type (Type=0, PrivateDriverDataSize=64)
+    613171  1556 OpenAdapter: UmdVideo 0, here 0
+    613171  1556 OpenAdapter: UmdReportFL11 0, here 0
+    613171  1556 OpenAdapter: KMD adapter info 0x80004005, magic 0x00000000, UmdDdi 0, UmdMsaa 0 (here 0), UmdRedirect 0: offering D3D10.0
+    613171  1556 . GetCaps
+    613171  1556 GetCaps: 3D pipeline levels 0x3
+    613171  1556 GetCaps: type 130, 4 bytes
+    613171  1556 . GetSupportedVersions
+    613171  1556 . GetSupportedVersions
+    613171  1556 . D3DKMTQueryAdapterInfo
+    613171  1556 D3DKMTQueryAdapterInfo: type 27, 4 bytes
+    613171  1556 . GetCaps
+    613171  1556 GetCaps: type 128, 4 bytes
+    613171  1556 . GetCaps
+    613171  1556 GetCaps: type 129, 4 bytes
+    613171  1556 . GetCaps
+    613171  1556 GetCaps: type 131, 8 bytes
+    613171  1556 . GetCaps
+    613171  1556 GetCaps: type 132, 4 bytes
+    613171  1556 . GetCaps
+    613171  1556 GetCaps: type 134, 8 bytes
+    613171  1556 CalcPrivateDeviceSize: interface 0x000b000f, version 0xa, flags 0x2
+    613171  1556 . D3DKMTCreateDevice
+    613171  1556 . CreateDevice
+    613171  1556 CreateDevice Interface 0xb000f Version 0xa
+    613171  1556 D3DKMTEscape XXX
+    613171  1556 bind: runtime device 0000021E9716C348: NOT bound (GPU info escape 0x80004005, 0 params, valid 0x0; create context 0x80004005)
+    613171  1556 CreateDevice: screen softpipe
+    613203  1556 CreateDevice: D3D11.1 interface, video 2, fl11 0, flags 0x2 (pipeline level 1)
+    613203  1556 CreateDevice: done, DXGI_STATUS_NO_REDIRECTION
+    613203  1556 caps: CheckFormatSupport 1 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 1 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 2 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 2 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 3 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 3 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 4 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 4 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 5 -> 0x00000000 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 5 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 6 -> 0x00000000 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 6 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 7 -> 0x00000000 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 7 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 8 -> 0x00000000 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 8 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 9 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 9 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 10 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 10 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 11 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 11 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 12 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 12 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 13 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 13 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 14 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 14 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 15 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 15 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 16 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 16 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 17 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 17 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 18 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 18 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 19 -> 0x00000001 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 19 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 20 -> 0x00000001 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 20 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 21 -> 0x00000001 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 21 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 22 -> 0x00000001 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 22 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 23 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 23 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 24 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 24 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 25 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 25 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 89 -> 0x00000000 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 89 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 27 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 27 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 28 -> 0x000000c7 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 28 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 29 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 29 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 30 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 30 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 31 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x2 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x3 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x4 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x5 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x6 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x7 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x8 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x9 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x10 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x11 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x12 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x13 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x14 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x15 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x16 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x17 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x18 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x19 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x20 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x21 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x22 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x23 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x24 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x25 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x26 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x27 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x28 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x29 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x30 -> 0
+    613203  1556 caps: CheckMultisampleQualityLevels 31 x31 -> 0
+    613203  1556 caps: CheckFormatSupport 32 -> 0x00000007 (msaa 0)
+    613203  1556 caps: CheckMultisampleQualityLevels 32 x2 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x3 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x4 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x5 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x6 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x7 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x8 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x9 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x10 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x11 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x12 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x13 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x14 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x15 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x16 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x17 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x18 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x19 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x20 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x21 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x22 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x23 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x24 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x25 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x26 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x27 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x28 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x29 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x30 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 32 x31 -> 0
+    613218  1556 caps: CheckFormatSupport 33 -> 0x00000007 (msaa 0)
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x2 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x3 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x4 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x5 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x6 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x7 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x8 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x9 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x10 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x11 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x12 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x13 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x14 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x15 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x16 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x17 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x18 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x19 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x20 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x21 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x22 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x23 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x24 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x25 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x26 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x27 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x28 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x29 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x30 -> 0
+    613218  1556 caps: CheckMultisampleQualityLevels 33 x31 -> 0
+    613218  1556 caps: 1024 answers logged, no more for this device
+    613218  1556 . D3DKMTQueryAdapterInfo
+    613218  1556 D3DKMTQueryAdapterInfo: type 77, 4 bytes
+    613218  1556 D3DKMTQueryAdapterInfo: unsupported query type (Type=77, PrivateDriverDataSize=4)
+    613218  1556 . D3DKMTQueryAdapterInfo
+    613218  1556 D3DKMTQueryAdapterInfo: type 13, 4 bytes
+    613218  1556 . D3DKMTQueryAdapterInfo
+    613218  1556 D3DKMTQueryAdapterInfo: type 30, 4 bytes
+    613218  1556 . D3DKMTQueryAdapterInfo
+    613218  1556 D3DKMTQueryAdapterInfo: type 57, 4 bytes
+    613218  1556 D3DKMTQueryAdapterInfo: unsupported query type (Type=57, PrivateDriverDataSize=4)
+    613218  1556 . D3DKMTQueryAdapterInfo
+    613218  1556 D3DKMTQueryAdapterInfo: type 31, 28 bytes
+    613218  1556 . CreateBlendState1
+    613218  1556 . CreateDepthStencilState
+    613218  1556 . CreateRasterizerState
+    613218  1556 . CreateSampler
+    613218  1556 . SetBlendState
+    613218  1556 . SetDepthStencilState
+    613218  1556 . SetRasterizerState
+    613218  1556 . VsSetSamplers
+    613218  1556 . GsSetSamplers
+    613218  1556 . PsSetSamplers
+    613218  1556 video: the video function table handed over (relocate 0)
+    613218  1556 video: 4 decoder profile(s) (UmdVideo here 2, codecs 0xf, decoder available)
+    613218  1556 . D3DKMTQueryAdapterInfo
+    613218  1556 D3DKMTQueryAdapterInfo: type 35, 4 bytes
+    613218  1556 D3DKMTQueryAdapterInfo: unsupported query type (Type=35, PrivateDriverDataSize=4)
+    613218  1556 . CalcPrivateResourceSize
+    613218  1556 . CreateResource
+    613218  1556   primary 0 shared 0
+    613218  1556 CreateResource(176x144x1 hResource=0000021EA96F9E30)
+    613218  1556   ResourceDimension = 3
+    613218  1556   Usage = 0
+    613218  1556   BindFlags = 0x200
+    613218  1556   MapFlags = 0x0
+    613218  1556   MiscFlags = 0x0
+    613218  1556   Format = ???
+    613218  1556   SampleDesc.Count = 1
+    613218  1556   SampleDesc.Quality = 0
+    613218  1556   MipLevels = 1
+    613218  1556   ArraySize = 20
+    613218  1556   pPrimaryDesc = 0000000000000000
+    613218  1556 video: NV12 176x144 x20: no linear buffer handle (modifier 0x0), pictures are copied
+    613218  1556 . CalcPrivateResourceSize
+    613218  1556 . CreateResource
+    613218  1556   primary 0 shared 0
+    613218  1556 CreateResource(176x144x1 hResource=0000021E977F0230)
+    613218  1556   ResourceDimension = 3
+    613218  1556   Usage = 3
+    613218  1556   BindFlags = 0x0
+    613218  1556   MapFlags = 0x2
+    613218  1556   MiscFlags = 0x0
+    613218  1556   Format = ???
+    613218  1556   SampleDesc.Count = 1
+    613218  1556   SampleDesc.Quality = 0
+    613218  1556   MipLevels = 1
+    613218  1556   ArraySize = 1
+    613218  1556   pPrimaryDesc = 0000000000000000
+    613218  1556 . CalcPrivateResourceSize
+    613218  1556 . CreateResource
+    613218  1556   primary 0 shared 0
+    613218  1556 CreateResource(4096x1x1 hResource=0000021E977F2CB0)
+    613218  1556   ResourceDimension = 1
+    613218  1556   Usage = 3
+    613218  1556   BindFlags = 0x200
+    613218  1556   MapFlags = 0x3
+    613218  1556   MiscFlags = 0x0
+    613218  1556   Format = DXGI_FORMAT_UNKNOWN
+    613218  1556   SampleDesc.Count = 1
+    613218  1556   SampleDesc.Quality = 0
+    613218  1556   MipLevels = 1
+    613218  1556   ArraySize = 1
+    613218  1556   pPrimaryDesc = 0000000000000000
+    613218  1556 . CalcPrivateResourceSize
+    613218  1556 . CreateResource
+    613218  1556   primary 0 shared 0
+    613218  1556 CreateResource(4096x1x1 hResource=0000021E977F4230)
+    613218  1556   ResourceDimension = 1
+    613218  1556   Usage = 3
+    613218  1556   BindFlags = 0x200
+    613218  1556   MapFlags = 0x3
+    613218  1556   MiscFlags = 0x0
+    613218  1556   Format = DXGI_FORMAT_UNKNOWN
+    613218  1556   SampleDesc.Count = 1
+    613218  1556   SampleDesc.Quality = 0
+    613218  1556   MipLevels = 1
+    613218  1556   ArraySize = 1
+    613218  1556   pPrimaryDesc = 0000000000000000
+    613218  1556 . CalcPrivateResourceSize
+    613218  1556 . CreateResource
+    613218  1556   primary 0 shared 0
+    613218  1556 CreateResource(65536x1x1 hResource=0000021E977F57B0)
+    613218  1556   ResourceDimension = 1
+    613218  1556   Usage = 3
+    613218  1556   BindFlags = 0x200
+    613218  1556   MapFlags = 0x3
+    613218  1556   MiscFlags = 0x0
+    613218  1556   Format = DXGI_FORMAT_UNKNOWN
+    613218  1556   SampleDesc.Count = 1
+    613218  1556   SampleDesc.Quality = 0
+    613218  1556   MipLevels = 1
+    613218  1556   ArraySize = 1
+    613218  1556   pPrimaryDesc = 0000000000000000
+    613218  1556 . CalcPrivateResourceSize
+    613218  1556 . CreateResource
+    613218  1556   primary 0 shared 0
+    613218  1556 CreateResource(1048576x1x1 hResource=0000021E977F5D30)
+    613218  1556   ResourceDimension = 1
+    613218  1556   Usage = 3
+    613218  1556   BindFlags = 0x200
+    613218  1556   MapFlags = 0x3
+    613218  1556   MiscFlags = 0x0
+    613218  1556   Format = DXGI_FORMAT_UNKNOWN
+    613218  1556   SampleDesc.Count = 1
+    613218  1556   SampleDesc.Quality = 0
+    613218  1556   MipLevels = 1
+    613218  1556   ArraySize = 1
+    613218  1556   pPrimaryDesc = 0000000000000000
+    613218  1556 video: HEVC Main decoder 176x144 created (AV1 stream form 0, VP9 options 0x0, zero copy possible)
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 video: HEVC Main frame 1 decoded into slice 0 (surface 0, 176x144, 1 slices, 1664 bytes), copied
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 video: HEVC Main frame 2 decoded into slice 1 (surface 1, 176x144, 1 slices, 256 bytes), copied
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 video: HEVC Main frame 3 decoded into slice 2 (surface 2, 176x144, 1 slices, 128 bytes), copied
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 . ResourceCopyRegion
+    613218  1556 . ResourceMap
+    613218  1556 . ResourceUnmap
+    613218  1556 video: HEVC Main decoder 176x144 destroyed after 12 frames, 0 errors, 0 into the texture; process total 12 pictures, 0 errors, 0 us in the decoder, driver runs 0 (fake); zero copy 0 pictures, 0 textures imported, 0 refused, 0 refreshed
+    613218  1556 video: NV12 decoder textures: 0 for the decoder to write (0 with shader resource binding), 1 set up failed (0 of them shared); copied into: 0 CPU access, 0 shared, 0 zero copy off; plane views aliasing 0, plane textures for 0, 0 layers read back for them
+    613218  1556 . DestroyResource
+    613218  1556 . DestroyResource
+    613218  1556 . DestroyResource
+    613218  1556 . DestroyResource
+    613218  1556 . DestroyResource
+    613218  1556 . DestroyResource

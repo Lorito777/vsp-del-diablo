@@ -1,0 +1,63 @@
+D3D11CreateDevice with VIDEO_SUPPORT: 0x00000000, feature level 10_1
+ID3D11VideoDevice: yes (0x00000000)
+NV12 format support: 0x00000000 0x3882c320 decoder-output texture2d
+decoder profiles: 4
+  {1b81be68-a0c7-11d3-...} H.264 VLD no FGT NV12 yes
+  {5b11d51b-2f4c-4452-...} HEVC Main NV12 yes
+  {463707f8-a1d0-4585-...} VP9 profile 0 NV12 yes
+  {b8be4ccb-cf53-46ba-...} AV1 Main NV12 yes
+chromium probe:
+  feature level 10_1 (D3D11VideoDecoder needs 11_0)
+  ID3D11VideoDevice1: 0x00000000
+  ID3D11VideoContext1: 0x00000000
+  ID3D11Device5 (fences; the D3D12 decoder path only): 0x00000000
+  decoder profiles: 4
+    {1b81be68-...} H.264 VLD no FGT
+      Chromium's size probe: up to 4096x2304
+    {5b11d51b-...} HEVC Main
+      Chromium's size probe: up to 4096x2304
+    {463707f8-...} VP9 profile 0
+      Chromium's size probe: up to 4096x2304
+    {b8be4ccb-...} AV1 profile 0
+      Chromium's size probe: up to 4096x2304
+  H.264, 1080p as Chromium sets it up:
+    GetVideoDecoderConfigCount at 1920x1080: 1 (0x00000000)
+    config 0: ConfigBitstreamRaw 2, ConfigDecoderSpecific 0x0
+    CreateVideoDecoder 1920x1080, ConfigBitstreamRaw 2: 0x00000000
+    ConfigDecoderSpecific bit 14 0: one texture array
+    NV12 1920x1088 x18, DECODER|SHADER_RESOURCE, MiscFlags 0x2: 0x8007000e
+    the same with MiscFlags 0 (a decode swap chain's): 0x00000000
+    decoder output view, slice 3: 0x00000000
+    R8 (luma) view of slice 3 (ANGLE's EGL image of plane 0): 0x00000000
+    R8G8 (chroma) view of slice 3 (ANGLE's EGL image of plane 1): 0x00000000
+  HEVC Main, 1080p as Chromium sets it up:
+    GetVideoDecoderConfigCount at 1920x1080: 1 (0x00000000)
+    config 0: ConfigBitstreamRaw 1, ConfigDecoderSpecific 0x0
+    CreateVideoDecoder 1920x1080, ConfigBitstreamRaw 1: 0x00000000
+    ConfigDecoderSpecific bit 14 0: one texture array
+    NV12 1920x1080 x18, DECODER|SHADER_RESOURCE, MiscFlags 0x2: 0x8007000e
+    the same with MiscFlags 0 (a decode swap chain's): 0x00000000
+    decoder output view, slice 3: 0x00000000
+    R8 (luma) view of slice 3 (ANGLE's EGL image of plane 0): 0x00000000
+    R8G8 (chroma) view of slice 3 (ANGLE's EGL image of plane 1): 0x00000000
+  VP9 profile 0, 1080p as Chromium sets it up:
+    GetVideoDecoderConfigCount at 1920x1080: 1 (0x00000000)
+    config 0: ConfigBitstreamRaw 1, ConfigDecoderSpecific 0x0
+    CreateVideoDecoder 1920x1080, ConfigBitstreamRaw 1: 0x00000000
+    ConfigDecoderSpecific bit 14 0: one texture array
+    NV12 1920x1080 x18, DECODER|SHADER_RESOURCE, MiscFlags 0x2: 0x8007000e
+    the same with MiscFlags 0 (a decode swap chain's): 0x00000000
+    decoder output view, slice 3: 0x00000000
+    R8 (luma) view of slice 3 (ANGLE's EGL image of plane 0): 0x00000000
+    R8G8 (chroma) view of slice 3 (ANGLE's EGL image of plane 1): 0x00000000
+  AV1 Main, 1080p as Chromium sets it up:
+    GetVideoDecoderConfigCount at 1920x1080: 1 (0x00000000)
+    config 0: ConfigBitstreamRaw 1, ConfigDecoderSpecific 0x0
+    CreateVideoDecoder 1920x1080, ConfigBitstreamRaw 1: 0x00000000
+    ConfigDecoderSpecific bit 14 0: one texture array
+    NV12 1920x1080 x18, DECODER|SHADER_RESOURCE, MiscFlags 0x2: 0x8007000e
+    the same with MiscFlags 0 (a decode swap chain's): 0x00000000
+    decoder output view, slice 3: 0x00000000
+    R8 (luma) view of slice 3 (ANGLE's EGL image of plane 0): 0x00000000
+    R8G8 (chroma) view of slice 3 (ANGLE's EGL image of plane 1): 0x00000000
+chromium: blocked by: feature level below 11_0
