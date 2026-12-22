@@ -18,6 +18,10 @@
  */
 
 #include "maliwddm.h"
+
+#ifdef _MSC_VER
+#pragma warning(disable : 4127)     /* MW_T618 es constante: en otro chip esta llamada siempre dice que no */
+#endif
 #include "../../video/vsp_kmd.h"
 
 typedef struct _MW_VSP_SESSION {
