@@ -664,11 +664,6 @@ static void WatchdogTick(MW_WATCHDOG *W, ULONG Seconds)
         PutDword(key, L"T_GpuChanges", A->T618Changes);
         PutDword(key, L"T_GpuPll", A->T618Pll);
         PutDword(key, L"T_GpuMeasMhz", A->T618MeasMhz);
-        PutDword(key, L"T_CpuLevel", A->T618CpuLevel);
-        PutDword(key, L"T_CpuBrakes", A->T618CpuBrakes);
-        PutDword(key, L"T_CpuSt", A->T618CpuSt);
-        PutDword(key, L"T_CpuBoot", A->T618CpuBoot);
-        PutDword(key, L"T_CpuOn", A->T618CpuVa != NULL);
         PutDword(key, L"T_GpuMeasMaxMhz", A->T618MeasMaxMhz);
         PutDword(key, L"T_ScanLastWhy", A->T618LastWhy);
         PutDword(key, L"T_ScanReady", A->ScanReady);

@@ -99,6 +99,9 @@ typedef struct _MW_ALLOCATION {
     LIST_ENTRY Live;
     ULONG64 Serial;
     volatile LONG Pins;
+    /* The CPU's view of the pages from MdlPage on (MwAllocKva), through an MDL
+     * of the driver's own. */
+    struct _MW_ALLOC_KVA *volatile Kva;
 } MW_ALLOCATION;
 
 /* One process's GPU memory (memory.c). Pid 0 is a free entry. */
@@ -579,7 +582,6 @@ struct _MW_ADAPTER {
     PUCHAR T618DvfsVa, T618ThmVa; KTIMER T618DvfsTimer; KDPC T618DvfsDpcObj; BOOLEAN T618DvfsOn;   /* dvfs_t618.c */
     ULONG T618MaxIdx, T618IdleIdx, T618Idx, T618Cgm, T618ThmRaw, T618ThmCtl, T618Throttles, T618Ticks; LONG T618TempMc, T618TempMaxMc, T618ThmK, T618ThmB; ULONG T618Efuse;
     PUCHAR T618ApbVa; ULONG T618HwMax, T618Cap, T618LastJobs, T618Quiet, T618Changes, T618Pll, T618MeasMhz, T618MeasMaxMhz; ULONG64 T618LastCy; LONGLONG T618LastT; BOOLEAN T618CycOn;
-    PUCHAR T618CpuVa; ULONG T618CpuLevel, T618CpuTicks, T618CpuBrakes, T618CpuSt, T618CpuBoot;   /* dpu_t618.c */
     ULONG LastPath;             /* the last flip shown: 1 scanned out, 2 copied, 3 copied and turned */
     ULONG64 CopyBytesAvoided;
     ULONG64 FlipCallTicks, FlipCallMaxTicks;
@@ -990,6 +992,8 @@ void MwCopyForget(MW_ADAPTER *A, struct _MW_ALLOCATION *Alloc, BOOLEAN Freed);
 void MwAllocLive(MW_ADAPTER *A, struct _MW_ALLOCATION *Alloc);
 void MwAllocDead(MW_ADAPTER *A, struct _MW_ALLOCATION *Alloc);
 void MwAllocNoPages(MW_ADAPTER *A, struct _MW_ALLOCATION *Alloc);
+PUCHAR MwAllocKva(struct _MW_ALLOCATION *Alloc, PMDL Mdl);
+void MwAllocKvaRelease(struct _MW_ALLOCATION *Alloc);
 void MwDcClean(PVOID Va, SIZE_T Length);            /* cache.asm */
 void MwDcCleanInvalidate(PVOID Va, SIZE_T Length);
 void MwCommandStop(MW_ADAPTER *A);

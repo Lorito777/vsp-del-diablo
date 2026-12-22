@@ -815,6 +815,8 @@ static struct {
           Lock, Unlock, Render, Escape, EnumAdapters2, WaitForIdle;
    /* WDDM 2.x residency; optional, used only when the KMD asks for it */
    KMT_FN CreatePagingQueue, MakeResident;
+   /* A CPU event per submission (optional): see w_render_inner */
+   KMT_FN SignalSynchronizationObject2;
 } kmt;
 
 struct wbo {
@@ -1253,7 +1255,7 @@ wddm_init(void)
 #define R(n) kmt.n = kmt_resolve(#n)
    R(CreateDevice); R(DestroyDevice); R(CreateContext); R(CreateAllocation); R(DestroyAllocation);
    R(Lock); R(Unlock); R(Render); R(Escape); R(EnumAdapters2); R(WaitForIdle);
-   R(CreatePagingQueue); R(MakeResident);
+   R(CreatePagingQueue); R(MakeResident); R(SignalSynchronizationObject2);
 #undef R
    if (!kmt.CreateDevice || !kmt.CreateContext || !kmt.CreateAllocation || !kmt.DestroyAllocation ||
        !kmt.Lock || !kmt.Unlock || !kmt.Render || !kmt.Escape || !kmt.EnumAdapters2 || !kmt.WaitForIdle)
@@ -1445,6 +1447,43 @@ w_destroy(D3DKMT_HANDLE h)
    kmt.DestroyAllocation(&da);
 }
 
+/* Several allocations in one call: what wdead_flush hands back after an
+ * idle, up to WDEAD_FLUSH of them. One pfnDeallocateCb for each cost dwm.exe
+ * 6.7 ms apiece in dxgkrnl at WDDM 2.0 on the TaishanPi 3M (2026-11-28,
+ * slow log: destroy-closed 429 ms for 64, inside a flush when Start
+ * closed), and the whole frame waited. A negative answer means none was
+ * destroyed, and the caller frees them one by one as before. */
+static long
+w_destroy_n(const D3DKMT_HANDLE *h, uint32_t n)
+{
+   if (ddi.on) {
+      D3DDDICB_DEALLOCATE d = {0};
+      d.NumAllocations = n;
+      d.HandleList = h;
+      cb_begin("Deallocate", n);
+      return cb_end("Deallocate", ddi.cb.pfnDeallocateCb(ddi.device, &d), n, 1);
+   }
+   D3DKMT_DESTROYALLOCATION da = {0};
+   da.hDevice = wdevice;
+   da.phAllocationList = h;
+   da.AllocationCount = n;
+   return kmt.DestroyAllocation(&da) >= 0 ? 0 : -1;
+}
+
+/* C:\\mali\\dealloc-one: free closed allocations one call each, as before
+ * 2026-11-28. Read once a process. */
+static int
+dead_batch(void)
+{
+   static int on = -1;
+   if (on < 0) {
+      on = GetFileAttributesA("C:\\mali\\dealloc-one") == INVALID_FILE_ATTRIBUTES;
+      if (!on)
+         DebugPrintf("switch C:\\mali\\dealloc-one: present, closed allocations are freed one call each\n");
+   }
+   return on;
+}
+
 /*
  * The runtime callbacks this shim made last, and the one in flight on each
  * thread. A device the runtime removes (malikm_note_removed) says which
@@ -1630,6 +1669,35 @@ w_render_inner(UINT commandLength, UINT allocations)
    walloc_size = r.NewAllocationListSize;
    wpatch = r.pNewPatchLocationList;
    wpatch_size = r.NewPatchLocationListSize;
+   /*
+    * A CPU event the scheduler sets when this submission is done, as the
+    * runtime path has. Without it, "done" was the KMD's fences agreeing
+    * with nothing queued: but a Render the GPU scheduler has not yet handed
+    * the KMD is in neither, so a submission made a moment before read as
+    * done. Panfrost's BO cache took that as idle and gave a batch's buffers
+    * to the next batch while the GPU had not run the first (the Mali-G610's
+    * OpenGL under FurMark: its incremental rendering descriptors were
+    * overwritten before the GPU read them, read faults at 0x20, a group
+    * reset every few seconds; none with PAN_MESA_DEBUG=nocache).
+    */
+   if (kmt.SignalSynchronizationObject2) {
+      HANDLE ev = CreateEventW(NULL, TRUE, FALSE, NULL);
+      if (ev) {
+         D3DKMT_SIGNALSYNCHRONIZATIONOBJECT2 sig = {0};
+         sig.hContext = wcontext;
+         sig.Flags.EnqueueCpuEvent = 1;
+         sig.CpuEventHandle = ev;
+         if (kmt.SignalSynchronizationObject2(&sig) >= 0) {
+            if (ddi.last_event)
+               CloseHandle(ddi.last_event);
+            ddi.last_event = ev;
+            ddi.last_unsignalled = 0;
+            return 0;
+         }
+         CloseHandle(ev);
+      }
+   }
+   ddi.last_unsignalled = 1;
    return 0;
 }
 
@@ -1714,6 +1782,8 @@ wddm_poll_idle(void)
 static void
 wdead_flush(void)
 {
+   if (wdead_n > 1 && dead_batch() && w_destroy_n(wdead, wdead_n) >= 0)
+      wdead_n = 0;              /* all of them in one call */
    for (uint32_t i = 0; i < wdead_n; i++)
       w_destroy(wdead[i]);
    if (wdead_n && trace_on())
@@ -1896,7 +1966,7 @@ wsubmit(const struct wchain *c, unsigned chains)
             bo->used = wseq;
       }
    }
-   if (ddi.on && !ddi.last_unsignalled)
+   if (ddi.last_event && !ddi.last_unsignalled)
       wring_push(wseq, ddi.last_event);
    return 0;
 }
@@ -3768,7 +3838,8 @@ s_done(int w, uint64_t seq)
    unsigned d = s_dev(w);
    if (seq <= sdone[d])
       return 1;
-   if (ddi.on) {
+   if (ddi.on || (ddi.last_event && !ddi.last_unsignalled)) {
+      /* The submissions' own events (both paths, w_render_inner). */
       wring_poll();
       if (wring.done > sdone[d])
          sdone[d] = wring.done;

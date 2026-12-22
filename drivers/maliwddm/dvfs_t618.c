@@ -17,7 +17,7 @@
  * mC = k * raw - b, con ideal_k 262 / ideal_b 66400 de sharkl5 y la calibracion de fabrica del
  * efuse (copia en 0x800, palabra 15 = offset 0x3c: bit 0 signo, bits 1-7 ratio, bits 8-15 delta
  * del sensor 0), como sprd_thm_sensor_calibration. En esta tablet: k 256, b 55650.
- * Guardia: >= 80 C baja un escalon, <= 72 C sube uno (hasta GpuMaxIdx), >= 90 C al minimo.
+ * Guardia: >= 85 C baja un escalon, <= 78 C sube uno (hasta GpuMaxIdx), >= 95 C al minimo.
  * Sin lectura valida, 384 MHz. */
 
 #define DVFS_PA         0x60110000u
@@ -69,63 +69,6 @@ static void T618SetIdx(MW_ADAPTER *A, ULONG Idx)
     A->T618Cgm = RR(A->T618ApbVa, 0x4) | (RR(A->T618ApbVa, 0x8) << 16);
 }
 
-/* ---- Freno del procesador (v637) ----
- * La UEFI (DvfsRapido, v09u) deja el DVFS de CPU por hardware de Linux prendido, con las tablas y
- * voltajes de Linux, en la fila 10 de los chiquitos (0x322A8000+0x214, 2002 MHz) y la 6 de los
- * grandes (+0x224, 2002 MHz). El hardware sube/baja voltaje y reloj solo al cambiar de fila; las
- * filas 3..10 y 1..6 las probo la UEFI una por una (ANALISIS_VELOCIDAD.txt). Aqui solo se elige
- * fila segun la temperatura, de a un nivel por paso, y SOLO si el arranque dejo 10/6. */
-#define CPUDVFS_PA 0x322A8000u
-static const UCHAR T618CpuRows[6][2] = { {10, 6}, {9, 5}, {8, 4}, {7, 3}, {5, 1}, {4, 1} };
-static const USHORT T618CpuMhz[6] = { 2002, 1820, 1716, 1536, 1229, 1144 };
-
-static void T618CpuSet(MW_ADAPTER *A, ULONG L)
-{
-    if (A->T618CpuVa == NULL)
-        return;
-    RW(A->T618CpuVa, 0x214, T618CpuRows[L][0]);
-    RW(A->T618CpuVa, 0x224, T618CpuRows[L][1]);
-    A->T618CpuLevel = L;
-}
-
-static void T618CpuTick(MW_ADAPTER *A, LONG Mc)
-{
-    ULONG l = A->T618CpuLevel;
-    if (A->T618CpuVa == NULL)
-        return;
-    A->T618CpuTicks++;
-    if (Mc == MAXLONG || Mc >= 82000) {
-        if (l < 5)
-            l++, A->T618CpuBrakes++;            /* cada medio segundo un nivel mas */
-    } else if (Mc <= 72000 && l > 0 && (A->T618CpuTicks % 6) == 0) {
-        l--;                                    /* cada 3 s uno menos */
-    }
-    if (l != A->T618CpuLevel)
-        T618CpuSet(A, l);
-    A->T618CpuSt = (RR(A->T618CpuVa, 0x214) & 0xF) | ((RR(A->T618CpuVa, 0x224) & 0xF) << 4) |
-                   ((RR(A->T618CpuVa, 0x38) & 0x1F) << 8) | (((RR(A->T618CpuVa, 0x40) >> 10) & 0x1F) << 16);
-}
-
-static void T618CpuStart(MW_ADAPTER *A)
-{
-    /* v638: el freno de CPU (v637) esta BORRADO. Regla del proyecto: nada de reguladores, voltajes ni
-     * frecuencias de CPU. No se mapea ni se escribe nada de la CPU. */
-    A->T618CpuVa = NULL;
-    A->T618CpuLevel = 0;
-}
-
-static void T618CpuStop(MW_ADAPTER *A)
-{
-    if (A->T618CpuVa == NULL)
-        return;
-    while (A->T618CpuLevel > 0) {               /* de vuelta como lo dejo la UEFI, fila por fila */
-        T618CpuSet(A, A->T618CpuLevel - 1);
-        KeStallExecutionProcessor(20000);
-    }
-    MmUnmapIoSpace(A->T618CpuVa, PAGE_SIZE);
-    A->T618CpuVa = NULL;
-}
-
 static VOID T618DvfsDpc(PKDPC Dpc, PVOID Ctx, PVOID A1, PVOID A2)
 {
     MW_ADAPTER *A = (MW_ADAPTER *)Ctx;
@@ -135,7 +78,6 @@ static VOID T618DvfsDpc(PKDPC Dpc, PVOID Ctx, PVOID A1, PVOID A2)
 
     A->T618LastJobs = A->JobsDone;
     A->T618TempMc = mc;
-    T618CpuTick(A, mc);
     /* reloj medido: ciclos de la GPU (CYCLE_COUNT 0x90) contra el contador del sistema */
     if (A->GpuUp && A->Gpu.Regs != NULL) {
         LARGE_INTEGER f, t = KeQueryPerformanceCounter(&f);
@@ -182,7 +124,7 @@ static void T618DvfsStart(MW_ADAPTER *A)
     LARGE_INTEGER due;
     ULONG i;
 
-    A->T618MaxIdx = MwSetting(A, L"GpuMaxIdx", 4);
+    A->T618MaxIdx = MwSetting(A, L"GpuMaxIdx", 3);   /* 3 = 768 MHz si nadie dice otra cosa */
     A->T618IdleIdx = MwSetting(A, L"GpuIdleIdx", 0);
     if (A->T618MaxIdx > 4)
         A->T618MaxIdx = 4;              /* 850 MHz: lo maximo de Samsung */
@@ -243,7 +185,6 @@ static void T618DvfsStart(MW_ADAPTER *A)
         A->T618ThmCtl = RR(t, THM_CTL);
     }
     MwLog(A, L"T618GpuMaxIdx", A->T618MaxIdx);
-    T618CpuStart(A);
     KeInitializeTimer(&A->T618DvfsTimer);
     KeInitializeDpc(&A->T618DvfsDpcObj, T618DvfsDpc, A);
     due.QuadPart = -10000LL * 1000;     /* primer paso al segundo */
@@ -257,7 +198,6 @@ static void T618DvfsStop(MW_ADAPTER *A)
         return;
     KeCancelTimer(&A->T618DvfsTimer);
     KeFlushQueuedDpcs();
-    T618CpuStop(A);
     T618SetIdx(A, 0);                   /* de vuelta a 384 MHz */
     if (A->T618ApbVa) { MmUnmapIoSpace(A->T618ApbVa, PAGE_SIZE); A->T618ApbVa = NULL; }
     if (A->T618ThmVa) { MmUnmapIoSpace(A->T618ThmVa, PAGE_SIZE); A->T618ThmVa = NULL; }

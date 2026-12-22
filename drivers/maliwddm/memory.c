@@ -327,6 +327,7 @@ static void FreeAllocation(MW_ADAPTER *A, MW_ALLOCATION *Alloc)
     MwVdecGone(A, Alloc, MW_VDEC_GONE_DESTROY);
     MemDestroyed(A, Alloc);
     MwCopyForget(A, Alloc, TRUE);
+    MwAllocKvaRelease(Alloc);
     ExAcquireFastMutex(&A->MmuLock);
     MwScanUnmap(A, Alloc);
     if (Alloc->Mapped && A->GpuUp)
@@ -570,6 +571,10 @@ static NTSTATUS BuildPaging1x(MW_ADAPTER *a, DXGKARG_BUILDPAGINGBUFFER *Arg)
         if (pages > alloc->Pages)
             pages = alloc->Pages;
         PPFN_NUMBER pfn = MmGetMdlPfnArray(Arg->MapApertureSegment.pMdl) + Arg->MapApertureSegment.MdlOffset;
+        /* Mapped again without an unmap: the CPU's view of the pages it
+         * had goes first (MwAllocKva). */
+        if (alloc->Kva != NULL)
+            MwCopyForget(a, alloc, FALSE);
         ExAcquireFastMutex(&a->MmuLock);
         st = MkMmuMapPages(&a->Gpu, alloc->GpuVa, pfn, pages, (alloc->Flags & MW_ALLOC_NOEXEC) != 0);
         alloc->Mapped = NT_SUCCESS(st);
@@ -584,10 +589,9 @@ static NTSTATUS BuildPaging1x(MW_ADAPTER *a, DXGKARG_BUILDPAGINGBUFFER *Arg)
          * dirty line written back later would land on what the GPU has
          * drawn since. To memory now, and out of the caches. */
         if (alloc->Mapped && (alloc->Flags & (MW_ALLOC_CACHED | MW_ALLOC_CPU)) == MW_ALLOC_CACHED) {
-            PUCHAR va = (PUCHAR)MmGetSystemAddressForMdlSafe(Arg->MapApertureSegment.pMdl,
-                                                             NormalPagePriority | MdlMappingNoExecute);
+            PUCHAR va = MwAllocKva(alloc, Arg->MapApertureSegment.pMdl);
             if (va != NULL)
-                MwDcCleanInvalidate(va + (SIZE_T)alloc->MdlPage * PAGE_SIZE, (SIZE_T)pages << PAGE_SHIFT);
+                MwDcCleanInvalidate(va, (SIZE_T)pages << PAGE_SHIFT);
         }
         /* an export of the pages it had before ends (vdecexport.c) */
         MwVdecGone(a, alloc, MW_VDEC_GONE_MAP);
@@ -602,8 +606,13 @@ static NTSTATUS BuildPaging1x(MW_ADAPTER *a, DXGKARG_BUILDPAGINGBUFFER *Arg)
     }
     case DXGK_OPERATION_UNMAP_APERTURE_SEGMENT: {
         MW_ALLOCATION *alloc = (MW_ALLOCATION *)Arg->UnmapApertureSegment.hAllocation;
-        if (alloc == NULL || !a->GpuUp)
+        if (alloc == NULL)
             return STATUS_SUCCESS;
+        if (!a->GpuUp) {
+            /* the pages go back to VidMm all the same: no CPU view may outlive them */
+            MwCopyForget(a, alloc, FALSE);
+            return STATUS_SUCCESS;
+        }
         a->Unmaps++;
         ExAcquireFastMutex(&a->MmuLock);
         MwScanUnmap(a, alloc);
