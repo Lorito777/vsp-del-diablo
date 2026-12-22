@@ -84,6 +84,7 @@
     <ClCompile Include="pcw.c" />
     <ClCompile Include="vdecexport.c" />
     <ClCompile Include="vdecproxy.c" />
+    <ClCompile Include="vspproxy.c" />
     <ClCompile Include="..\common\maligpu.c" />
   </ItemGroup>
 
